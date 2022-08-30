@@ -1,6 +1,6 @@
 # Cloud Computing
 
-
+![Cloud computing](https://github.com/Rajeevkumar09/Technical-Writing-Samples/blob/main/cloud%20comp.jpg)
 
 Cloud computing is the delivery of different services like storage, servers, software, networking, and databases, through the Internet.
 
